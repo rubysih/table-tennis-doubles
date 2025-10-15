@@ -1,3 +1,17 @@
+/* 保留安全區並避免手機地址列擠壓 */
+.safe-app {
+  min-height: 100dvh;
+  padding:
+    calc(env(safe-area-inset-top, 0px)) calc(env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px)) calc(env(safe-area-inset-left, 0px));
+}
+
+/* 新增外層包裹，維持比例避免跑版（正方形 1:1，可按需改） */
+.table-wrap {
+  width: min(100%, 960px);
+  margin: 0 auto;
+  aspect-ratio: 1 / 1;
+  display: grid;
+}
 /* styles.css 重點：2x2 佈局 + 白底黑框，只有 .serve 高亮 */
 :root {
   --text: #111;
